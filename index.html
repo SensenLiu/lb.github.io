@@ -2,12 +2,24 @@
 <html>
 
 <head>
-  <meta http-equiv="refresh" content="0;url=https://m.tb.cn/h.Spd9RfKLoRnwZ2M">
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0;url=" id="refreshMeta">
+  <script>
+    // 标准Base64编码的淘宝链接
+    const encodedLink = "aHR0cHMlM0EvL20udGIuY24vaC5TcGQ5UmZLTG9SbndaMk0=";
+
+    // 解码函数：处理Base64并还原URL转义
+    function decode(encoded) {
+      while (encoded.length % 4) encoded += '=';
+      return decodeURIComponent(atob(encoded));
+    }
+
+    // 解码后设置自动跳转
+    const target = decode(encodedLink);
+    document.getElementById('refreshMeta').setAttribute('content', `0;url=${target}`);
+  </script>
 </head>
 
-<body>
-  <!-- 点击链接 -->
-  <a href="https://m.tb.cn/h.Spd9RfKLoRnwZ2M">点击访问页面</a>
-</body>
+<body></body>
 
 </html>
